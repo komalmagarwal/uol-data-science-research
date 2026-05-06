@@ -1,4 +1,4 @@
-# Data Science Research — GCSE Attainment and Deprivation
+# Data Science Research: GCSE Attainment and Deprivation
 
 Final project for DSM020 (University of London Data Science & AI 
 programme).
